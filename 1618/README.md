@@ -1,13 +1,25 @@
-# 1618 Rounded and 1618 Mono
+# 1618 Fonts 2.4.0 and 0618 Legacy
 
-**1618 design and adaptation author: Matthias A. Peterseim.**
+Four new families: **1618 Rounded**, **1618 Rounded Narrow**, **1618 Mono**, **1618 Mono Narrow**.
+The previous two families are retained, with unchanged outlines and advances, under the names **0618 Rounded** and **0618 Mono**.
 
-1618 Rounded is a proportional, engraving-inspired typeface with eight weights and matching obliques. 1618 Mono is its fixed-width companion for tables, charts and measurement readouts. Both families have eight weights and matching obliques. Version 1.1 gives the heavier Rounded cuts more space.
+Each family has eight weights (Thin 100, Light 300, Regular 400, Roman 450, Medium 500, Semibold 600, Bold 700, Extrabold 800), upright and 12° oblique: 96 desktop faces in all. Every face retains 8,790 Unicode mappings. The four new families additionally include ten oldstyle digit alternates through OpenType `onum`; `lnum` restores lining figures.
 
-[Download the finished release in OTF and WOFF2](https://github.com/alberti1492/datto-d-din/releases/tag/1618-v1.1) · [Online specimen](https://1618instruments.com/fonts/) · [Weight specimen](https://1618instruments.com/fonts/weights.html)
+The new Regular uses a nominal 66-unit engraving tool stroke, round terminals and exposed corners, and sharp inside corners. Dense symbols retain documented optical adjustments where a full-width stroke would close a counter. Filled symbols retain their filled meaning and native proportions. Symbols are fitted at the centreline before stroking, rather than by compressing finished outlines.
 
-![1618 Rounded and 1618 Mono specimen](specimen.png)
+1618 Mono uses a 620-unit fixed advance, Mono Narrow 520 units. Combining marks have zero advance. These faces have no pair kerning that would disturb their grids. The proportional families retain their pair spacing.
 
-The 1618 designs are derived from Datto D-DIN Regular, designed by Charles Nix at Monotype, and use additional outlines from the Noto font project. Both families are distributed under the SIL Open Font License 1.1. [Licence and upstream notices](OFL.txt) · [Font log](FONTLOG.txt)
+## Files
 
-Upstream sources are [Datto D-DIN, build 100](https://github.com/amcchord/datto-d-din/tree/e199c8441e758d6e492cd01ef52c3c67ba4bae26) and [Noto Sans, Noto Sans Math, Noto Sans Symbols and Noto Sans Symbols 2](https://github.com/google/fonts/tree/5bb28733cec313b63fbd415b574b5ae35c8aa8b8).
+Each new-family ZIP contains all 16 OTF desktop faces, equivalent complete WOFF2 files, the licence and a readme. `0618-Legacy-1.1.1.zip` contains the renamed previous families. `MANIFEST.json` records each shipped file and SHA-256 digest. Web specimens use smaller same-origin subsets; the downloads contain complete fonts.
+
+For a side-by-side Mac installation, remove the earlier 1618-named legacy faces before installing the new families, and install the renamed 0618 faces to retain the older designs. Keep an original backup. Applications with cached font lists may need to be reopened.
+
+## Editable sources
+
+The OTFs contain editable cubic CFF outlines, not raster graphics. These compiled outline masters are supplied in the family archives. The sources archive provides geometry/verification scripts, a dependency lockfile and an editing example. To export a font to editable XML: `fonttools ttx font.otf`; to rebuild: `fonttools ttx font.ttx`. Historical study scripts are provided for provenance; they reference local study inputs and are not a one-command clean rebuild of every hand-reviewed design decision.
+
+## Credits and licence
+
+Designer: Charles Nix / Matthias A. Peterseim. Manufacturer: 1618 Instruments.
+SIL Open Font License 1.1. Retain all copyright and licence notices supplied in `OFL.txt`.

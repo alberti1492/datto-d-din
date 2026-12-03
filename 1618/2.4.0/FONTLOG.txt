@@ -1,0 +1,3 @@
+2026-12-03 — 1618 Fonts 2.4.0
+Four new complete families, each 16 styles. Engraving constructions, revised spacing, oldstyle figures, native-proportion symbols, circular enclosures and uniform centreline-based symbol strokes. Dense optical exceptions retained to preserve counters.
+The previous 32 faces are renamed 0618 Rounded and 0618 Mono; their outlines and advances are preserved.

@@ -1,9 +1,12 @@
 # Datto D-DIN and the 1618 font families
 
-This fork adds **1618 Rounded** and **1618 Mono**, distributed under the SIL Open Font License 1.1. **1618 design and adaptation author: Matthias A. Peterseim.**
+**1618 Fonts 2.4.0** provides four new complete families: **1618 Rounded**, **1618 Rounded Narrow**, **1618 Mono**, **1618 Mono Narrow**. The previous two designs are retained as **0618 Rounded** and **0618 Mono**.
 
-- [1618 typefaces, specimen and licence](1618/README.md)
-- [1618 font release](https://github.com/alberti1492/datto-d-din/releases/tag/1618-v1.1)
+Eight weights, upright and oblique, with 8,790 Unicode characters per face. Designer: Charles Nix / Matthias A. Peterseim. Manufacturer: 1618 Instruments. SIL Open Font License 1.1.
+
+- [Download the complete release](https://github.com/alberti1492/datto-d-din/releases/tag/1618-v2.4.0)
+- [Family documentation, credits and installation](1618/README.md)
+- [Web specimens](https://1618instruments.com/fonts/)
 
 ---
 
