@@ -1,25 +1,12 @@
-# 1618 Fonts 2.4.0 and 0618 Legacy
+# 1618 Fonts 3.0.0
 
-Four new families: **1618 Rounded**, **1618 Rounded Narrow**, **1618 Mono**, **1618 Mono Narrow**.
-The previous two families are retained, with unchanged outlines and advances, under the names **0618 Rounded** and **0618 Mono**.
+1618 Rounded, 1618 Rounded Narrow, 1618 Mono, 1618 Mono Narrow. Eight weights each upright and 12-degree oblique: 64 OTF desktop fonts and equivalent full WOFF2 webfonts. 8,790 Unicode mappings and 8,820 glyphs per face. OpenType onum enables oldstyle figures; lnum restores lining figures. Mono uses a 620-unit fixed advance; Mono Narrow 520 units.
 
-Each family has eight weights (Thin 100, Light 300, Regular 400, Roman 450, Medium 500, Semibold 600, Bold 700, Extrabold 800), upright and 12° oblique: 96 desktop faces in all. Every face retains 8,790 Unicode mappings. The four new families additionally include ten oldstyle digit alternates through OpenType `onum`; `lnum` restores lining figures.
+Approved engraving-derived forms, uniform tool strokes with optical exceptions for dense signs, rounded outer terminals and sharp inner corners. H7 optical lowercase-height adjustment and S1 proportional spacing. Revised capital S, arrows, stars, checks and crosses follow 0618. Oldstyle figures preserve stroke and form rather than scaling entire digits.
 
-The new Regular uses a nominal 66-unit engraving tool stroke, round terminals and exposed corners, and sharp inside corners. Dense symbols retain documented optical adjustments where a full-width stroke would close a counter. Filled symbols retain their filled meaning and native proportions. Symbols are fitted at the centreline before stroking, rather than by compressing finished outlines.
+Charles Nix / Matthias A. Peterseim · 1618 Instruments
+SIL Open Font License 1.1; see OFL.txt.
 
-1618 Mono uses a 620-unit fixed advance, Mono Narrow 520 units. Combining marks have zero advance. These faces have no pair kerning that would disturb their grids. The proportional families retain their pair spacing.
+The prior designs remain available as 0618 Rounded and 0618 Mono; they are not replaced by this release. Previous releases remain available.
 
-## Files
-
-Each new-family ZIP contains all 16 OTF desktop faces, equivalent complete WOFF2 files, the licence and a readme. `0618-Legacy-1.1.1.zip` contains the renamed previous families. `MANIFEST.json` records each shipped file and SHA-256 digest. Web specimens use smaller same-origin subsets; the downloads contain complete fonts.
-
-For a side-by-side Mac installation, remove the earlier 1618-named legacy faces before installing the new families, and install the renamed 0618 faces to retain the older designs. Keep an original backup. Applications with cached font lists may need to be reopened.
-
-## Editable sources
-
-The OTFs contain editable cubic CFF outlines, not raster graphics. These compiled outline masters are supplied in the family archives. The sources archive provides geometry/verification scripts, a dependency lockfile and an editing example. To export a font to editable XML: `fonttools ttx font.otf`; to rebuild: `fonttools ttx font.ttx`. Historical study scripts are provided for provenance; they reference local study inputs and are not a one-command clean rebuild of every hand-reviewed design decision.
-
-## Credits and licence
-
-Designer: Charles Nix / Matthias A. Peterseim. Manufacturer: 1618 Instruments.
-SIL Open Font License 1.1. Retain all copyright and licence notices supplied in `OFL.txt`.
+Editable cubic outlines are included in every font. Historical geometry and verification scripts are supplied for provenance in the sources archive; they reference local study inputs and are not a one-command clean rebuild. Existing applications may need reopening to refresh their font caches.

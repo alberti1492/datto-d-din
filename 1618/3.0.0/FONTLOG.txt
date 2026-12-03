@@ -1,0 +1,3 @@
+2026-12-03 — 1618 Fonts 3.0.0
+Four complete families; 8 weights upright and oblique. Approved a/s, H7 optical heights and S1 spacing. Revised symbols, capital S, oldstyle figures and U+201F spacing. All 8790 Unicode mappings and 8820 glyphs preserved per face.
+0618 Rounded and Mono remain unchanged legacy references.
