@@ -1,0 +1,648 @@
+{
+  "release": "4.0.0",
+  "font_revision": "0.804",
+  "faces": 64,
+  "glyph_outline_checks": 564480,
+  "rows": [
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-BoldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "7c7025b3b7028ae17926fba347770402ea75428e6af63d007af2a01f2410a3ff",
+      "woff2_sha256": "045f56a07e958af55eea6ec592e98e19a476b12538082b704c3159f4a10c631b"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Regular.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "df3803605a648bcd04da5ddf131891b68d7ad5497447fa3e8b10eb1febc3c406",
+      "woff2_sha256": "f3bc98fb867da2d3813f0f1f43519a064b75a4664a15cd81efc6d02d02d17843"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Light.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "8591783c10a981670b8e62736010ea424e90f78c10531de8db151465a7e436cc",
+      "woff2_sha256": "8434af66b0bcf8f0d498bb94a8122b794dd2bb53be57fdc4d6222a3eed15c69f"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-ThinItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "eed148691481e4ec29d8502af92ab711d37545e58b362da72bf0049caf70ea58",
+      "woff2_sha256": "7f2be3020c655ffacb21187dda60d5eb69e3ba9aa4c30195eb1731b74c277a03"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-MediumItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "712bf0350a3702d1714ab555aa185c9d950bbd25433bc25d6ca9ce99e2c072bb",
+      "woff2_sha256": "67cc18d04b3e9e95c90d908b4bd234789fdd6bfcc8156e290a05b0445bf3d1a1"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-RegularItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "6bac473ed5341740e419d0bf506bf92da254ef7abb196516a4d724f090d7c828",
+      "woff2_sha256": "6c92768860ac7c975372cedcaa1ddab35d698a5392142d420612325eb249c0f3"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-RomanItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "b4ee1eb528e9765d9206d2eb385e90bcb79506e952764a7976d0e7c3ed3768d2",
+      "woff2_sha256": "9cdec143cddee2014c1ac98efb5f45976216418e67ae099b34f96431873b6765"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Thin.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "29d740e3f4928eb985c05e9f49b144adf3b7c86a2ae83a60cb91e4cc4c12856a",
+      "woff2_sha256": "4a3757e3d4a09d7862a365540d84251c6b8a73970337a9e95bcb8d1c340dd2de"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Bold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "07c6ede5abda0cc08371cea2517707b6f4d2fcc1fe80e7d440ea923a3d438165",
+      "woff2_sha256": "7994ac4766c8b2db9ac0c5bc78557de9fdf88d909ec5d94f914bc0afd676cdb9"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-ExtraboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "5216488c2a5e9c65f51d55bf07ac8dc675555feb499971f49246039fae68090d",
+      "woff2_sha256": "b4cd181ba3795314bcc786233a0673394bb496e8e596cdb14b848b6e96dff526"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-LightItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9e92c069eaef11ac2950aea8d737febe19b59e70a1203ae3dfeefdf46ab3540b",
+      "woff2_sha256": "7c9687b31ae47545477f3fddfb61a070e8bfcbd1f997e48383e3c1939a25b972"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Extrabold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "6081aa3cf716f507e114c09db67045f07f9476a94a66fc5e51fd053f89c5001b",
+      "woff2_sha256": "693c2ee5fd5bd10c1f49b7e93d8290c5e86af3a65e0c83bb918dbdbf741fda87"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-SemiboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "ffb458d93fe7387be1b248f965e9d3a809452eee57edbf5676c9aa8262663470",
+      "woff2_sha256": "8cfa1b98bf3440de5077391caacd333aa5c37f094190ad2ba8ee4b5297dddf63"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Medium.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "a0764836e7d93358a74d3ae43ffaa2d91929b34caad74ff363e2cb16e969986d",
+      "woff2_sha256": "b466722342fdcc106bb886266d6eafe7ce66a89a72c2c207f54bdeaf94dbff02"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Semibold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "86f05894b7056a4940bad1ee8569a68ca031ce39a2d8ac638d819db7112739e6",
+      "woff2_sha256": "48c5062126892cbcee3e8ae3e6f3328b98fcf3f6c32db5f38aff50184bd3839c"
+    },
+    {
+      "family": "1618 Standard",
+      "file": "1618 Fonts/1618 Standard/1618Standard-Roman.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "df9730f598e4e93ec372e6cb686b2814b6fd379ef1c367e944f23a4f143d6e37",
+      "woff2_sha256": "ebfd5ae5322d52ce6531b7c074737916cb784d2cd6dd241f31efbe147cfef42f"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-RegularItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "12d8d08d1b772209cb0dcde449a22187727bbdbb71d93a057c37686ed2697ce1",
+      "woff2_sha256": "66c991859b1f2fd3d90a1d5656c89f352d7b633233bfd39569dd68d801671c63"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Bold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "b8e8b1eb6020d3e468ccc3b215d71c46a704c6c5ddc95efb68c668d455602d6d",
+      "woff2_sha256": "33c3813e972851df61d4167d992895971d376a0e27d117f8b365c2b04b6cac15"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-MediumItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "bbc788fbd55d3587228d6e76edec4b2f6a9cb585b5bd7c0fd5de9cc733c33a39",
+      "woff2_sha256": "095288a6979d96b445fc7e9faf05d4fcea3a0cf93740b603b99099514afe9721"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-LightItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "ed3da40111a8711be02e92f957b254c730f3299b763d9b2e2bf4bcd1cc82028b",
+      "woff2_sha256": "351d6c99eca2ab41de42d406c8a80b482cfcdadfff9af7a93c843a86f5ac41b4"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Extrabold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "c794d2b08abea7d866c6a60fb8f14114f81c50a76ad4f7f46901dc68019c95c4",
+      "woff2_sha256": "b88397304304a0b5078036bb032a7f9fac00743a7aa1afa78c526fb8771fc338"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Thin.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "493f52d71e4cc0b4fef9595ca93b3ea58bec4187266d8d2f8d51c0d3e7390bb8",
+      "woff2_sha256": "ceb4a6d060bceea724f8f7cdd7e5a556b7d0d6320eaadc927aa37b1d2cca80c0"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Regular.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "c6fbf6065c5a5db9b811393f57ba49e0a8dc98eda35c61281b1c4db3e4e55a85",
+      "woff2_sha256": "f1f1733a7b249ae30f70d319fd25b2b3f5be0dd305563ec703003af2af84c1a4"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Light.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "4132432a2f17c413a2fb9ab638f6c80c1a8c0bf120e205ab0b46e7f24122385d",
+      "woff2_sha256": "b4ecc086408da9e188c12f5b7eb673a2f210aa21abf4f6490766c9a6d301fc41"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-SemiboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9866d2d744f8e9fd25066c98df7b96cf515cb45def547264e14f58606b891718",
+      "woff2_sha256": "df0c6f853b590222eed20a4753c75735a65f209575051e1b87649ec0f1a47708"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-ExtraboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "4c987966d7217ba1887bc60e603d2e5e2d4ca649b38767e5905ba8e8bf45f4f6",
+      "woff2_sha256": "934622ec2cfba8cca507f033954ce932735d3a1d24c054a04f1c978c24230b9b"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-BoldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "2000ffd86887083a2f3976b3f312bc6ea5346eaa02d7eb8c84f2b1421860126d",
+      "woff2_sha256": "6381ff687b5e54a350b869b6d6bea5568d69e835756b72c82458bcefea107e07"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-ThinItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9b7c54b78f4c2903caa761d14a359d7f398a076f1fd789b9fe82503f6bd3a8b1",
+      "woff2_sha256": "acde2e9d4560c448e93624a97cfe4be5bbbc509d98b8c28f5d059387d9fe9632"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Medium.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "73c1287d7810df2210ecb0dc5e4d91b4265cf475a4142987c427eca584795df4",
+      "woff2_sha256": "5ddeef892c1ab70026cfb83040c5259764375965f1cb62b6cc41afbc1712d68f"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-RomanItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "071d42b1dd5193b36e0fceb25e91a90a6b89220c036bf94e45e85e681fe40588",
+      "woff2_sha256": "d6be20a72aa59223fb0f2bdd164c0d1b1eeb1564c57d7be055a5075cc9a03326"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Semibold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "436c2f2eb862f1cc41065e6d19796c393a9f13b48289c1713633ff7052a69ee6",
+      "woff2_sha256": "a1b4264e89be4f219584547c67a623df142e87d1431a14116586814d27e1a4a7"
+    },
+    {
+      "family": "1618 Standard Narrow",
+      "file": "1618 Fonts/1618 Standard Narrow/1618StandardNarrow-Roman.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9cae2097aa4cd7a5412ff53022dff12abef3dae72502acce2557078a4f09e69b",
+      "woff2_sha256": "6e981fb55d02c9239c6313dd3db6bc89e32fc4c4f9380754f834dde84b5a042f"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-MediumItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "bed81f7aae75f84f7c8741f0adbf51b8b7ab28ce25698a67bbe386d4d487f982",
+      "woff2_sha256": "9822143a38936d0384a2a7e6eaeec0a98e6e723027b6a065a512801aa4283bed"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Extrabold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "e603492d04da6d00fc73f6ec0b7bfecd52b43c721507e9f82902d3ca5f4286ef",
+      "woff2_sha256": "aa26b4c38f1069bb6cbbaf56069fc1e75a50ea663b43828293989afd34420d9d"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-RomanItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9c96d9b3b7017a08687aa8bc1a740c642e35ac61542d8a0eded90a68fb86a008",
+      "woff2_sha256": "e14136352d0dbe6ec88eb180b923efb1c2ab25ff4ec8f4199405246fc12bd455"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Semibold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "e3563aa0ab39d34b86df76f5d852860bfdbc37cd5a18175fdd6a4d2934bde708",
+      "woff2_sha256": "b0021b08f39dcee15258393cfc3d4e69b1f4fb6d43dc424ce69ac16bc92daf0b"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-SemiboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "927441bb19579c3ab664859fd3796e222ab731d3d1d28e0794d31ea4de8a4c78",
+      "woff2_sha256": "b8b12aa4e6df552db7b7aafd6c4ef94b4ad93417bbbd5b24c59ddc1b9f557947"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-RegularItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "254974d5ffba8ecd8705d8de0f94c972adeb15f6e212fd35bfbb936cf0ae3c22",
+      "woff2_sha256": "50222c2224bd24f42ec0e90e379efecf4ecdd0f0f80576c8dd8e5a1c9746cdc2"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-ExtraboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "3d76c4ed0eea5cbf6b79e524754ea35f4137c3dd11105100789d89dbee5da769",
+      "woff2_sha256": "4e4e407c6ce93b658b4cb72e0a49d5258af4570ff0c0024ade69351e1f79ae2f"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Regular.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "d89b3281d8a4835bd4e24444d569a85e7735461fb9c156bb1eb2ead724978a57",
+      "woff2_sha256": "a022301a0471e4b05064f33f1abfa79ae23ccf283880218f175361aceebfce0e"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Roman.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "ac4baf2a3e6aff27eb6c8308912cb02e30fd3ccd86fe46cee8dde599ea7a6cf5",
+      "woff2_sha256": "30296ced363f9d91c7e53b521bf9e2d35f6979086d81617fb0f84406e7e067d6"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Medium.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "c38d636f49cbb3e6673060bd63102ec2eddbae6840682be1b83da520eba40518",
+      "woff2_sha256": "a1bb3e8e66c6eb7b9e733ff70c6a45d7ecd4a0a011215e2ac12de9f718148adf"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-LightItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "fe3a0461368a2219c7e008b1df5b2fd0acb76a139fe2b80a13ae52e1f07db4c8",
+      "woff2_sha256": "e06c0d3d92416ec39d049338c6c9203b9730e08b102f52d0da9881f8fc08bd59"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Light.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "40938fe5b1826d56110aa0bc8e6cafdddbc6d728d7dbb831f2be50b2a701d326",
+      "woff2_sha256": "ad3a58146b146a86dc2aeda33f4cb1958dec94f94c89bd5668aa43f1c30176ed"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-ThinItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "449837b2007eb8a7ac9c965c8674ebb00ff625088e591f3e9ec4a0a8c471f5a3",
+      "woff2_sha256": "c7c9860af3ac4357e5b4849f0edef8c5e6c27e45a7eea5fda3a3079eb2fd4e3a"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Bold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "b3b1fe11e811306c9e658f428ca7ab6babc283a86e192bf08dc4dff6d6e3634e",
+      "woff2_sha256": "09ac882f65850e9845172715ce8438aa359fa6d4c0eb749f73781fe2ac069d1c"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-BoldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "3583e14271dc5e419209796091dce0589588ebe7166666b27eac2341be8f3e15",
+      "woff2_sha256": "3fda6e241d1955c86f03972c3d16296b455e31e8ee4dcee457d74bc3d75c7e84"
+    },
+    {
+      "family": "1618 Standard Mono",
+      "file": "1618 Fonts/1618 Standard Mono/1618StandardMono-Thin.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "863be0b8b00b99aac013d4bea2e538fc0da9451281676790b976b1037deab323",
+      "woff2_sha256": "79f4ebbccb713e2821b7e6d58e20e7ec4992461ead20b88d488819a14d3a6913"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Semibold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "72a6833071a088462f8f61b565d90ab8c45faa00564b85ba950f7f593d7c466a",
+      "woff2_sha256": "75b0ac48b0fcbbb790f7f36edc165740a7e58bf3fd28accd391ee32d62d0e048"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-LightItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "0ab5192e71ff797f2712c4af5a3e81208d63c722d5d8f2448026502efffd51cf",
+      "woff2_sha256": "e8eec91eaf9e4139ee1dca01968f43ff9574a2b59653b23d763f9c3cce5fcae6"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-MediumItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "ada80cf760f1699ba45a3815a5c99daa27a7dae4b83934f059a4a27e66e106cd",
+      "woff2_sha256": "b28f032e37ff737ebaeca2515ea830e41e773b359ce92285c0cd99346e9209a8"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Regular.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "7fec4af40399478f29dfa2f26133705804104c82513570f684ff3f28604083c6",
+      "woff2_sha256": "44f7dc13f19320ae85d2c2b9e4d25770881fc49ba03c12e00d29599c8aa9e2cc"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Light.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "e48105370f215207e2841892f2bcddd01499ecd5f7155cc7e617ef81bf4ed268",
+      "woff2_sha256": "0cd6d9eae0276919c8175948644adeda8ee11a84f6da1628bfd3731016f255e0"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-RegularItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "1cd25617295644160cc6f4b80ed73be28143607e1b011a71ccd492c2b96c7bc4",
+      "woff2_sha256": "5aa570a558f4cacc43b5fc8f3c226a2a029865d6fc39e7118e341877d4fbcde9"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Roman.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "bb8c856893cccac29e043a744e3c0e0aab92398ddfdc39c15bfa22c051557c55",
+      "woff2_sha256": "d1329ad6799e55eca5a5a7f83b3a17fbbc3004af31e1b52689c2279070cab48f"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-SemiboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "d436719def39dc6f568f40742e9962984f5c58c85645a2995aceba3871173b58",
+      "woff2_sha256": "dd9013039610c92074b62b4ba546859c201c1ee138e8495aa23ba5532e1109a5"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Extrabold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "e2e3084c990bc190a0150f0472aac7a2516606dfa77b337e4a3eb17b45194c11",
+      "woff2_sha256": "c205c0f421c4ed459c0e35973b2e1e6e4dc46343a3a2dca1d5381b16ac10ddcb"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-ExtraboldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "9e974971516f69ab663c897c73d05947de7adaaa3b25c40c7a827489d2f1c4de",
+      "woff2_sha256": "b45bd7e4c2511d4a206a9ebe6495082c2daa4417e9340c55d3a4d7d2fe2fdd7d"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-ThinItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "6586e64d8c566076783390ae3ab20c05abf95eb2a7ba9d31d1305aa8b407af0c",
+      "woff2_sha256": "28e9ee24d69feee499601782b1368c65e93986c918cb5ddfc6ded47b631adacc"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-BoldItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "2070682a91ef627bc8b8b61ca36a66c632254057c82122356492bd889455eaee",
+      "woff2_sha256": "0398bb6feeabb62fde49b0879287a5f4ace3fbfd102dcbfcddb9ea9f33abccf5"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-RomanItalic.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "1309171baab2ef758989cbbeb935fc97ca884d8ba17e57780e66a7e0dce87fd4",
+      "woff2_sha256": "747472284751d82c0c007006d38192d0fd77e430df8c8f9b0cd602f3b0b83525"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Bold.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "bd6dc10a13dd689a5bf6195e0b6dd3c7df75f6398d38d9d1490551ab9008d479",
+      "woff2_sha256": "89ffaf23ba28578a4cb5ef9d94487fe6320d3728f2740a74aa50240c529eaaeb"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Medium.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "e6d0fd3ae2d0a26dfc57b0550641eaf59fd7881478f1df6af801963448475a5c",
+      "woff2_sha256": "81a341632a852e917918fe1dd5ecd177e38118bfb3b2bb87e77908ec5928ea34"
+    },
+    {
+      "family": "1618 Standard Mono Narrow",
+      "file": "1618 Fonts/1618 Standard Mono Narrow/1618StandardMonoNarrow-Thin.otf",
+      "glyphs": 8820,
+      "unicode": 8790,
+      "empty": 51,
+      "all_outlines_drawn": true,
+      "sha256": "acf43c6a1f0b3998d7e1add19515fa1301d9527425ec87771fea9f457e47ec8f",
+      "woff2_sha256": "a76d1e5f319d8d194ebd341c3db83e84967016dc7cf9eeb89f9cd15b60c9bc51"
+    }
+  ]
+}

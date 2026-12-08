@@ -10,3 +10,8 @@ SIL Open Font License 1.1; see OFL.txt.
 The prior designs remain available as 0618 Rounded and 0618 Mono; they are not replaced by this release. Previous releases remain available.
 
 Editable cubic outlines are included in every font. Historical geometry and verification scripts are supplied for provenance in the sources archive; they reference local study inputs and are not a one-command clean rebuild. Existing applications may need reopening to refresh their font caches.
+
+
+## 1618 Standard 4.0.0
+
+Four new Standard families (Standard, Standard Narrow, Standard Mono, Standard Mono Narrow), 64 upright/italic cuts, 8,820 glyphs per face. Approved revision 0.804. Rounded 3.0.0 and 0618 legacy are preserved. [Download Standard families](https://github.com/alberti1492/datto-d-din/releases/tag/1618-standard-v4.0.0). [Release documentation](4.0.0/).
